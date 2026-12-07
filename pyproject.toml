@@ -4,6 +4,8 @@
 [build-system]
 requires = ["setuptools>=68.2,<83", "wheel"]
 
+
+
 ##
 # Add extra configuration options in .meta.toml:
 #  [pyproject]
@@ -24,7 +26,7 @@ profile = "plone"
 ##
 
 [tool.black]
-target-version = ["py310"]
+target-version = ["py39"]
 
 ##
 # Add extra configuration options in .meta.toml:
@@ -93,6 +95,11 @@ pytest-plone = ['pytest', 'zope.pytestlayer', 'plone.testing', 'plone.app.testin
 #    "gitpython = ['git']",
 #    "pygithub = ['github']",
 #  ]
+#
+# The Zope and Plone mappings above are included by default. For a package
+# used outside the Zope world they are noise, and can be turned off with:
+#  [pyproject]
+#  plone_mappings = false
 ##
 
 [tool.check-manifest]
