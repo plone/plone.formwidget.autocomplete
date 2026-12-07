@@ -6,4 +6,4 @@ template = "default"
 commit-id = "2.13.2"
 
 [tox]
-test_matrix = {"6.1" = ["*"], "6.0" = ["*"]}
+test_matrix = {"6.3" = ["*"], "6.2" = ["*"]}
