@@ -6,11 +6,14 @@ Changelog
 
 Breaking changes:
 
-- *add item here*
+- Move code to `src` layout [gforcada]
+- Use python native namespaces [gforcada]
+- Test against Plone 6.3 and 6.2 [gforcada]
+- Drop support for Python versions lower than 3.11 [gforcada]
 
 New features:
 
-- *add item here*
+- Update configuration file with `plone.meta` [gforcada]
 
 Bug fixes:
 
